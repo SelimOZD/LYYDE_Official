@@ -6,8 +6,6 @@
 
 <h1 align="center">LYYDE</h1>
 
----
-
 <p align="center"><b>Your music copilot, inside FL Studio.</b></p>
 
 <p align="center">
