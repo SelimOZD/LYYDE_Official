@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Buy LYYDE or read the FAQ
+    url: https://lyyde.vercel.app
+    about: Pricing, licence keys, the installer and the buyer instructions.
+  - name: Email support
+    url: mailto:ewwanivo@gmail.com
+    about: Licence problems, activation, or anything private. Do not post keys in an issue.

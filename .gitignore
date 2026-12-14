@@ -1,0 +1,31 @@
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Node (docs tooling only — the product is not Node)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Build and release artefacts: never commit these to the public repo
+*.exe
+*.msi
+*.zip
+*.7z
+*.dll
+*.vst3
+dist/
+build/
+
+# Local
+.env
+.env.*
